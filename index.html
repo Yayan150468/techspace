@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSpace - Solusi Meja Kerja Estetik</title>
+    <style>
+        /* TEMA 1: CYBER GAMING (Gradasi Hitam - Biru Gelap Futuristik) */
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Navigasi atas dengan warna merah jreng mencolok */
+        header {
+            background-color: #e11d48; 
+            color: white;
+            text-align: center;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(225, 29, 72, 0.3);
+        }
+
+        header h2 {
+            margin: 0;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        /* Wadah besar untuk menampung semua produk (Grid) */
+        .katalog-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        /* Kotak untuk masing-masing produk (Card Modern) */
+        .produk-card {
+            background: #1e293b; /* Warna abu-abu gelap premium agar kontras */
+            border: 1px solid #334155;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        /* Efek melayang saat card produk disentuh kursor */
+        .produk-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 30px -5px rgba(0, 0, 0, 0.5);
+            border-color: #3b82f6; /* Garis tepi menyala biru saat disentuh */
+        }
+
+        /* Area Foto Produk */
+        .produk-foto {
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Detail Teks di Dalam Card */
+        .produk-detail h3 {
+            color: #f8fafc; /* Warna teks putih cerah agar terbaca di background gelap */
+            margin: 15px 0 5px 0;
+            font-size: 20px;
+            line-height: 1.4;
+        }
+
+        /* Desain Harga Premium Menyala Biru */
+        .harga {
+            font-size: 24px;
+            color: #3b82f6; 
+            font-weight: 700;
+            margin: 10px 0;
+        }
+
+        /* Desain Poin Fitur */
+        .fitur {
+            margin: 20px 0;
+            padding-left: 0;
+            list-style: none; 
+        }
+
+        .fitur li {
+            margin-bottom: 10px;
+            color: #cbd5e1; /* Warna teks fitur abu-abu terang */
+            position: relative;
+            padding-left: 25px;
+            font-size: 14px;
+        }
+
+        /* Menambah ikon centang (✓) otomatis sebelum teks fitur */
+        .fitur li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+        }
+
+        /* Tombol Oranye Shopee Premium */
+        .btn-beli {
+            background: linear-gradient(135deg, #ff5722 0%, #ff3d00 100%);
+            color: white;
+            border: none;
+            padding: 16px 30px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 12px;
+            cursor: pointer;
+            width: 100%;
+            box-shadow: 0 10px 15px -3px rgba(255, 87, 34, 0.3);
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        /* Efek tombol saat disentuh */
+        .btn-beli:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 20px 25px -5px rgba(255, 87, 34, 0.4);
+        }
+        
+        .btn-beli:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Toko Merah Jreng + Deskripsi Baru -->
+    <header>
+        <h2>TechSpace Smart Store ⚡</h2>
+        <p>Upgrade your desk, elevate your setup. Solusi smart gadget & aksesori meja kerja estetik untuk produktivitas maksimal.</p>
+    </header>
+
+    <!-- Wadah Besar Katalog -->
+    <div class="katalog-container">
+
+        <!-- PRODUK 1 (SUDAH LINK AFFILIATE SHOPEE KAMU) -->
+        <div class="produk-card">
+            <div class="produk-foto">
+                <img src="produk1.webp" alt="Lampu Monitor Light Bar RGB" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+            </div>
+            <div class="produk-detail">
+                <h3>Lampu Monitor Light Bar RGB</h3>
+                <div class="harga">Rp182.000</div>
+                <ul class="fitur">
+                    <li>Pencahayaan RGB Asimetris (Tidak Silau di Mata)</li>
+                    <li>Meningkatkan Fokus & Estetika Meja Kerja</li>
+                    <li>Temperatur Warna & Kecerahan Dapat Diatur</li>
+                </ul>
+                
+                <!-- Tautan otomatis mengarah ke link affiliate shopee kamu -->
+                <a href="https://s.shopee.co.id/6pyOO1Y3fC" target="_blank" style="text-decoration: none;">
+                    <button class="btn-beli">Beli di Shopee 🛒</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- PRODUK 2 (CONTOH) -->
+        <div class="produk-card">
+            <div class="produk-foto">
+                <img src="produk2.webp" alt="Lampu Monitor Light Bar RGB" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+            </div>
+            <div class="produk-detail">
+                <h3>Holder HP Aluminium</h3>
+                <div class="harga">Rp249.000</div>
+                <ul class="fitur">
+                    <li>Bahan Aluminium Kokoh</li>
+                    <li>Bisa Dilipat & Portabel</li>
+                    <li>Sudut Kemiringan Bisa Diatur</li>
+                </ul>
+                <!-- Ganti tanda # di bawah dengan link affiliate produk 2 nanti -->
+                <a href="https://s.shopee.co.id/1gGIF3d5gi" target="_blank" style="text-decoration: none;">
+                    <button class="btn-beli">Beli di Shopee 🛒</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- PRODUK 3 (CONTOH) -->
+        <div class="produk-card">
+            <div class="produk-foto">
+                <img src="produk3.webp" alt="Lampu Monitor Light Bar RGB" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+            </div>
+            <div class="produk-detail">
+                <h3>Mousepad Premium Leather</h3>
+                <div class="harga">Rp175.000</div>
+                <ul class="fitur">
+                    <li>Bahan Kulit Sintetis Premium</li>
+                    <li>Tahan Air & Mudah Dibersihkan</li>
+                    <li>Ukuran Luas Menutupi Meja</li>
+                </ul>
+                <!-- Ganti tanda # di bawah dengan link affiliate produk 3 nanti -->
+                <a href="https://s.shopee.co.id/9zvQAZkW49" target="_blank" style="text-decoration: none;">
+                    <button class="btn-beli">Beli di Shopee 🛒</button>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
